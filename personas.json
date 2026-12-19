@@ -485,5 +485,265 @@
       "theme": "light",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "seoyeon",
+    "platform": "web",
+    "profile": "26세 마케터. 인스타그램 릴스에서 앰플 광고를 보고 들어왔다. 앰플 하나만 살 생각이다.",
+    "goal": "컨디셔닝 앰플 상세를 찾아 무엇이 좋은지, 가격과 용량이 적당한지 보고, 세트가 더 나은지 비교한 뒤 하나를 장바구니에 담는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.5563,
+      126.9236
+    ],
+    "device": {
+      "name": "iPhone 15, Safari (WebKit)",
+      "emulate": "iPhone 15",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dohyun",
+    "platform": "web",
+    "profile": "35세 회사원. 아내 생일 선물을 찾고 있다. 화장품은 잘 모른다. 오래된 갤럭시를 쓴다.",
+    "goal": "선물로 무엇을 사면 좋을지 정하고, 선물 포장이나 메시지가 되는지, 언제 도착하는지 알아본다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.2636,
+      127.0286
+    ],
+    "device": {
+      "name": "Galaxy S8, Chrome (Chromium)",
+      "emulate": "Galaxy S8",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mira",
+    "platform": "web",
+    "profile": "62세. 딸이 카카오톡으로 보내 준 링크로 들어왔다. 글씨를 크게 봐야 한다. 인터넷 쇼핑이 서툴다.",
+    "goal": "무엇을 사면 되는지 이해하고, 전화로 물어보거나 주문할 방법이 있는지 찾는다. 어려운 영어 단어가 많은지 본다.",
+    "locale": "ko-KR",
+    "geo": [
+      36.3504,
+      127.3845
+    ],
+    "device": {
+      "name": "Galaxy A55, Chrome (Chromium)",
+      "emulate": "Galaxy A55",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "jiwoo",
+    "platform": "web",
+    "profile": "19세 대학 신입생. 용돈이 빠듯하다. 작은 아이폰을 쓴다.",
+    "goal": "가장 싼 제품 하나로 시작할 수 있는지, 첫 구매 쿠폰이나 신규 회원 혜택이 얼마인지 찾는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.5894,
+      127.0323
+    ],
+    "device": {
+      "name": "iPhone 12 Mini, Safari (WebKit)",
+      "emulate": "iPhone 12 Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hana",
+    "platform": "web",
+    "profile": "31세. 민감성 피부라 새 화장품을 쓸 때 늘 성분부터 본다. 향료와 알코올을 피한다.",
+    "goal": "세 제품의 전성분을 찾아 향료, 에탄올이 들어 있는지 확인하고, 민감성 피부 시험 결과가 있는지 찾는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.4837,
+      126.9015
+    ],
+    "device": {
+      "name": "iPhone 14 Pro, Safari (WebKit)",
+      "emulate": "iPhone 14 Pro",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "taeyang",
+    "platform": "web",
+    "profile": "28세 남성. 스킨케어를 처음 시작한다. 에센스와 앰플 차이를 모른다.",
+    "goal": "세 제품을 어떤 순서로, 언제, 얼마나 바르는지 이해한다. 남자도 써도 되는 제품인지 본다.",
+    "locale": "ko-KR",
+    "geo": [
+      35.8714,
+      128.6014
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "eunji",
+    "platform": "web",
+    "profile": "38세 워킹맘. 아이를 재운 밤에 다크 모드로 쇼핑한다. 리뷰 사진을 보고 결정한다.",
+    "goal": "리뷰 페이지에서 사진 리뷰와 나이대, 피부 타입이 비슷한 사람의 후기를 찾아 믿을 만한지 판단한다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.3943,
+      127.1112
+    ],
+    "device": {
+      "name": "iPhone 15 Plus, Safari (WebKit)",
+      "emulate": "iPhone 15 Plus",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "minsu",
+    "platform": "web",
+    "profile": "44세 남성. 적록 색약이다. 빨강과 초록을 잘 구분하지 못한다.",
+    "goal": "할인 가격과 원래 가격, 선택된 버튼과 아닌 버튼, 품절 같은 상태를 색 말고도 구분할 수 있는지 보며 코어 프로그램을 장바구니에 담는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.4563,
+      126.7052
+    ],
+    "device": {
+      "name": "Galaxy S8, Chrome (Chromium)",
+      "emulate": "Galaxy S8",
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "yuna",
+    "platform": "web",
+    "profile": "24세 뷰티 블로거. 태블릿으로 제품을 자세히 살펴보고 글을 쓴다.",
+    "goal": "브랜드 이야기, Apigena 기술 설명, 제품 사진을 꼼꼼히 보고 큰 화면에서 레이아웃이 어색한 곳을 찾는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.5443,
+      127.0557
+    ],
+    "device": {
+      "name": "iPad Mini, Safari (WebKit)",
+      "emulate": "iPad Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sungho",
+    "platform": "web",
+    "profile": "52세. 노안이 와서 작은 글씨를 읽기 힘들다. 고대비 모드를 켠다.",
+    "goal": "상세 페이지의 작은 글씨(각주, 시험 설명, 가격 안내)를 읽을 수 있는지, 버튼을 정확히 누를 수 있는지 본다.",
+    "locale": "ko-KR",
+    "geo": [
+      35.1595,
+      126.8526
+    ],
+    "device": {
+      "name": "iPhone 13 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 13 Pro Max",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "jieun",
+    "platform": "web",
+    "profile": "33세. 예전에 화장품을 샀다가 피부에 안 맞아 반품하느라 고생했다. 반품 조건을 먼저 본다.",
+    "goal": "개봉 후에도 교환, 반품이 되는지, 비용은 누가 내는지, 피부에 안 맞을 때 방법이 있는지 찾는다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.6584,
+      127.0618
+    ],
+    "device": {
+      "name": "iPhone SE (3rd gen), Safari (WebKit)",
+      "emulate": "iPhone SE (3rd gen)",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "kyungmin",
+    "platform": "web",
+    "profile": "40세 약사. 태블릿으로 본다. 기능성 화장품 표시와 시험 근거를 따져 본다.",
+    "goal": "미백, 주름 개선 기능성이 어느 제품에 어떻게 표시되어 있는지, 인체적용시험 조건(기관, 인원, 기간)이 분명한지 확인한다.",
+    "locale": "ko-KR",
+    "geo": [
+      37.2911,
+      127.0089
+    ],
+    "device": {
+      "name": "Galaxy Tab S9, Chrome (Chromium)",
+      "emulate": "Galaxy Tab S9",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sora",
+    "platform": "web",
+    "profile": "29세. 처음 보는 브랜드는 회사 정보부터 확인한다. 동작 줄이기를 켜 두었다.",
+    "goal": "판매 회사, 사업자 정보, 고객센터 운영 시간, 개인정보 처리 방침을 찾아 믿을 만한 쇼핑몰인지 판단한다.",
+    "locale": "ko-KR",
+    "geo": [
+      33.4996,
+      126.5312
+    ],
+    "device": {
+      "name": "iPhone 15 Pro, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "junseo",
+    "platform": "web",
+    "profile": "22세. 화면이 아주 좁은 옛 갤럭시를 아직 쓴다. 이것저것 빠르게 눌러 본다.",
+    "goal": "홈, Shop, 상세, 장바구니를 돌며 좁은 화면에서 글자가 잘리거나 버튼이 겹치거나 옆으로 밀리는 곳을 찾는다.",
+    "locale": "ko-KR",
+    "geo": [
+      35.5384,
+      129.3114
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium)",
+      "emulate": "Galaxy S9+",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hyejin",
+    "platform": "web",
+    "profile": "47세. 아주 오래된 작은 갤럭시를 쓴다. 페이지가 늦게 뜨면 기다리지 않고 나간다.",
+    "goal": "각 페이지가 뜨는 동안 빈 화면이 얼마나 오래 보이는지, 이미지와 영상이 늦게 떠서 화면이 튀는지 본다.",
+    "locale": "ko-KR",
+    "geo": [
+      36.6424,
+      127.489
+    ],
+    "device": {
+      "name": "Galaxy S5, Chrome (Chromium)",
+      "emulate": "Galaxy S5",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "daeun",
+    "platform": "web",
+    "profile": "27세. 결제는 늘 네이버페이로 한다. 회원가입은 귀찮아서 안 한다.",
+    "goal": "회원가입 없이 네이버페이로 살 수 있는 길이 어디 있는지 찾는다(네이버페이 버튼은 누르지 않고 위치와 안내만 확인).",
+    "locale": "ko-KR",
+    "geo": [
+      37.5759,
+      126.9768
+    ],
+    "device": {
+      "name": "iPhone 13, Safari (WebKit)",
+      "emulate": "iPhone 13",
+      "theme": "light"
+    }
   }
 ]
